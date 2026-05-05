@@ -1,0 +1,10 @@
+{
+  "name": "GradeGuard AI",
+  "description": "Futuristic academic performance prediction dashboard with deep-dark glassmorphism design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Predictive Modeling",
+    "Data Visualization",
+    "Responsive Dashboard"
+  ]
+}
